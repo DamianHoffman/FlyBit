@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ile znaków ma SMS? Limity i polskie litery – FlyBit</title>
+<meta name="description" content="Ile znaków ma SMS? 160 w GSM-7, ale tylko 70 z polskimi literami. Sprawdź limity segmentów, przykłady kosztów i sposoby na zmieszczenie się w jednym SMS-ie.">
+<link rel="canonical" href="https://damianhoffman.github.io/flybit-site/blog/ile-znakow-ma-sms/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAwIDEwMDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iV2luZ2VkIHJhYmJpdCBsb2dvIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIxMDAwIiByeD0iMjIwIiBmaWxsPSIjZmZmZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwNy4wNyA0Ni43MSkgc2NhbGUoMC44NDczKSI+PHBhdGggZmlsbD0iIzBkMGQwZCIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzEyLjEsOTU0LjdDMzA5LjAsOTUwLjggMzEwLjIsOTMzLjMgMzE0LjYsOTIwLjFDMzIzLjMsODk0LjIgMzg4LjYsNzg4LjMgNDIwLjcsNzQ4LjJDNDI0LjgsNzQzLjAgNDI4LjAsNzM4LjggNDI3LjgsNzM4LjZDNDI3LjcsNzM4LjUgNDI1LjAsNzM3LjYgNDIyLjAsNzM2LjZDNDA2LjgsNzMxLjcgMzk0LjgsNzE1LjkgMzg4LjMsNjkyLjVDMzg1LjksNjgzLjYgMzg1LjYsNjgwLjggMzg1LjUsNjY2LjVDMzg1LjUsNjQwLjYgMzg4LjAsNjM4LjYgNDEwLjcsNjQ2LjBDNDM1LjQsNjU0LjAgNDU4LjgsNjY1LjkgNDc4LjAsNjgwLjFMNDg2LjEsNjg2LjBMNTExLjMsNjczLjZDNjI3LjQsNjE2LjMgNzE2LjcsNTk1LjcgODA3LjQsNjA1LjRDODE0LjMsNjA2LjIgODEyLjIsNjA0LjggODAxLjAsNjAxLjFDNzY0LjYsNTg5LjAgNzI5LjgsNTg4LjAgNjY1LjAsNTk3LjFDNjIxLjQsNjAzLjIgNjE5LjUsNjAzLjQgNTkyLjUsNjAzLjRDNTcxLjYsNjAzLjUgNTY0LjcsNjAzLjEgNTU3LjMsNjAxLjdDNTI2LjksNTk1LjkgNTAzLjksNTg0LjMgNTA2LjUsNTc2LjBDNTA3LjMsNTczLjUgNTA5LjEsNTcyLjggNTM5LjUsNTYzLjVDNTg5LjYsNTQ4LjEgNjUyLjksNTI2LjUgNjU1LjYsNTIzLjhDNjU1LjgsNTIzLjUgNjQ3LjIsNTI1LjUgNjM2LjMsNTI4LjJDNjA0LjYsNTM2LjAgNTgyLjMsNTQwLjAgNTUzLjAsNTQzLjBDNDY4LjUsNTUxLjYgNDE0LjUsNTM3LjUgMzc1LjMsNDk2LjdDMzY1LjAsNDg1LjkgMzU5LjcsNDc4LjIgMzYwLjIsNDc0LjRDMzYwLjcsNDY5LjcgMzYzLjYsNDY5LjAgMzc5LjAsNDcwLjJDNDA5LjQsNDcyLjQgNDY0LjEsNDcwLjEgNTAyLjYsNDY1LjBDNTM0LjMsNDYwLjggNTM0LjYsNDYwLjUgNTA5LjAsNDU5LjhDNDQ0LjksNDU3LjkgMzk4LjksNDQ3LjMgMzYwLjMsNDI1LjRDMzE0LjgsMzk5LjcgMjgxLjQsMzUzLjggMjcwLjEsMzAxLjZDMjY3LjYsMjkwLjEgMjY3LjUsMjg3LjIgMjY5LjYsMjg0LjJDMjcyLjEsMjgwLjUgMjc1LjQsMjgxLjYgMjkyLjgsMjkxLjZDMzQxLjUsMzE5LjYgMzgzLjMsMzM1LjkgNDM5LjUsMzQ4LjlDNDU3LjIsMzUzLjEgNDYwLjIsMzUzLjMgNDUyLjksMzUwLjFDNDI0LjEsMzM3LjYgMzkyLjUsMzE5LjIgMzczLjUsMzAzLjlDMzI5LjYsMjY4LjYgMzAyLjQsMjE2LjUgMjk1LjUsMTU0LjZDMjkyLjcsMTI5LjcgMjkzLjcsMTE3LjQgMjk4LjUsMTE1LjJDMzAzLjEsMTEzLjEgMzA0LjAsMTEzLjggMzMyLjYsMTM4LjVDNDEzLjEsMjA4LjQgNDYyLjksMjM3LjUgNjI5LjUsMzEyLjVDNzEwLjMsMzQ4LjkgNzM5LjMsMzY1LjkgNzY1LjAsMzkxLjlDNzgyLjUsNDA5LjUgNzg4LjEsNDE3LjkgODEzLjksNDY0LjRDODQxLjcsNTE0LjYgODc1LjIsNTQ5LjMgOTEwLjUsNTY0LjRDOTI1LjMsNTcwLjggOTI0LjcsNTcwLjkgOTMxLjMsNTU5LjRDOTQyLjksNTM4LjkgOTU4LjcsNTIwLjYgOTcyLjksNTExLjJDOTc2LjQsNTA4LjkgOTc5LjEsNTA3LjAgOTc4LjksNTA2LjlDOTc4LjcsNTA2LjkgOTc2LjksNTA2LjYgOTc1LjAsNTA2LjNDOTA5LjQsNDk3LjYgODU1LjYsNDUyLjYgODQzLjAsMzk1LjdDODQxLjQsMzg4LjUgODQxLjUsMzg4LjYgODE5LjAsMzc4LjZDNzQxLjcsMzQzLjkgNzA3LjQsMzE3LjkgNjg1LjIsMjc3LjBDNjczLjAsMjU0LjQgNjY2LjAsMjIyLjEgNjY3LjUsMTk1LjhDNjY4LjMsMTgzLjEgNjY5LjgsMTc4LjQgNjczLjksMTc2LjNDNjc3LjksMTc0LjQgNjgwLjUsMTc2LjIgNjk3LjksMTk0LjJDNzQzLjUsMjQxLjIgNzgwLjYsMjY3LjAgODU0LjgsMzAzLjVDODk5LjksMzI1LjcgOTE0LjIsMzM0LjUgOTM1LjEsMzUyLjdDOTYwLjYsMzc0LjcgOTc1LjksMzkzLjkgOTk4LjcsNDMyLjFDMTAxOC42LDQ2NS41IDEwMjAuNCw0NjcuMiAxMDQ0LjIsNDczLjRDMTA5Ni41LDQ4Ny4xIDExMjMuNyw1MTAuMSAxMTU3LjIsNTY4LjhDMTE2Ny40LDU4Ni42IDExNjcuMiw1OTEuNCAxMTU1LjcsNjAzLjdDMTEzNC42LDYyNi4yIDEwOTYuOCw2MzguOSAxMDUwLjcsNjM5LjBDMTAzOS4wLDYzOS4wIDEwMzYuOSw2NDAuMSAxMDI2LjksNjUxLjFDMTAwMy45LDY3Ni43IDk5My4yLDY4Ni4xIDk3OS4xLDY5My40TDk3MC43LDY5Ny43TDk4OS42LDcwNC4wQzEwNDYuMyw3MjIuOCAxMTQxLjgsNzYyLjIgMTE0NC43LDc2OC4wQzExNDcuMSw3NzIuNyAxMTQyLjQsNzc3LjMgMTEyNy40LDc4NC44QzExMDUuMiw3OTUuOSAxMDc2LjcsODA0LjEgMTA0Mi4wLDgwOS4yQzEwMjEuMyw4MTIuMiA5NzQuNSw4MTIuNSA5NTUuNSw4MDkuN0M5MTcuOCw4MDQuMCA4OTAuNiw3OTUuOSA4NDMuNSw3NzYuMEM3ODUuMiw3NTEuNCA3NDIuOCw3NDMuOSA3MDQuNSw3NTEuNUM2ODYuNSw3NTUuMSA2NzYuNCw3NjAuNyA2NDcuOSw3ODIuNkM2MDUuMCw4MTUuNiA1NzkuMiw4MjkuNSA1NDEuNCw4NDAuNEM1MzAuNSw4NDMuNSA1MjAuMyw4NDUuNSA0ODguMCw4NTAuNUM0NjMuNCw4NTQuNCA0NDcuMyw4NjIuNCA0MjEuMCw4ODMuOUMzNzguMCw5MTkuMCAzNjcuMyw5MjcuMyAzNDkuMCw5MzkuM0MzMjcuMiw5NTMuNiAzMTUuNCw5NTguNSAzMTIuMSw5NTQuN3pNMTA2OS4zLDU1OC42QzEwNzYuNiw1NTUuNiAxMDgxLjksNTQ1LjggMTA4MC42LDUzNy41QzEwNzcuMiw1MTYuNCAxMDQ2LjcsNTE1LjcgMTA0MS45LDUzNi42QzEwMzkuOSw1NDUuMyAxMDQ0LjcsNTU1LjIgMTA1Mi41LDU1OC42QzEwNTYuNCw1NjAuMyAxMDY1LjIsNTYwLjQgMTA2OS4zLDU1OC42eiIvPjwvZz48cmVjdCB4PSIxNS4wIiB5PSIxNS4wIiB3aWR0aD0iOTcwIiBoZWlnaHQ9Ijk3MCIgcng9IjIwNS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDBkMGQiIHN0cm9rZS13aWR0aD0iMzAiLz48L3N2Zz4=" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="FlyBit">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:url" content="https://damianhoffman.github.io/flybit-site/blog/ile-znakow-ma-sms/">
+<meta property="og:title" content="Ile znaków ma SMS? Limity, polskie litery i koszt segmentów">
+<meta property="og:description" content="Ile znaków ma SMS? 160 w GSM-7, ale tylko 70 z polskimi literami. Sprawdź limity segmentów, przykłady kosztów i sposoby na zmieszczenie się w jednym SMS-ie.">
+<meta property="og:image" content="https://damianhoffman.github.io/flybit-site/blog/ile-znakow-ma-sms/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ile znaków ma SMS? Limity, polskie litery i koszt segmentów">
+<meta property="article:published_time" content="2026-10-16">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ile znaków ma SMS? Limity, polskie litery i koszt segmentów", "description": "Ile znaków ma SMS? 160 w GSM-7, ale tylko 70 z polskimi literami. Sprawdź limity segmentów, przykłady kosztów i sposoby na zmieszczenie się w jednym SMS-ie.", "inLanguage": "pl", "datePublished": "2026-10-16", "dateModified": "2026-10-16", "mainEntityOfPage": "https://damianhoffman.github.io/flybit-site/blog/ile-znakow-ma-sms/", "image": "https://damianhoffman.github.io/flybit-site/blog/ile-znakow-ma-sms/og.png", "author": {"@type": "Organization", "name": "FlyBit", "url": "https://damianhoffman.github.io/flybit-site/"}, "publisher": {"@type": "Organization", "name": "FlyBit", "logo": {"@type": "ImageObject", "url": "https://damianhoffman.github.io/flybit-site/apple-touch-icon.png"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://damianhoffman.github.io/flybit-site/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://damianhoffman.github.io/flybit-site/blog/"}, {"@type": "ListItem", "position": 3, "name": "Ile znaków ma SMS?", "item": "https://damianhoffman.github.io/flybit-site/blog/ile-znakow-ma-sms/"}]}</script>
+<style>
+/* ===== 1. Zmienne: motyw czarno-biały. Tu zmienisz kolory, font i szerokość ===== */
+:root{
+  color-scheme:dark;
+  --bg:#0a0a0a;                    /* tło: czerń */
+  --fg:#fff;                       /* tekst główny: biel */
+  --muted:#a3a3a3;                 /* tekst pomocniczy: szary (kontrast ok. 8:1) */
+  --line:rgba(255,255,255,.1);     /* cienkie linie */
+  --line-2:rgba(255,255,255,.22);  /* mocniejsze linie */
+  --panel:#121212;                 /* tło pola pobierania */
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; /* bez Google Fonts (RODO). Własny font: hostuj lokalnie */
+  --w:1120px; --pad:48px; --r:8px;
+}
+
+/* ===== 2. Baza ===== */
+*{box-sizing:border-box}
+html{scroll-padding-top:84px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.6 var(--font);-webkit-text-size-adjust:100%}
+a{color:inherit}
+p{margin:0}
+code{padding:.1em .4em;background:rgba(255,255,255,.08);border-radius:4px;font-size:.85em;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.skip{position:absolute;left:-999px;top:8px;z-index:10;background:#fff;color:#0a0a0a;padding:10px 14px;border-radius:var(--r)}
+.skip:focus{left:8px}
+h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.08}
+h1{font-size:clamp(2.4rem,5.8vw,4rem);letter-spacing:-.045em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3.2vw,2.25rem)}
+h3{font-size:1.125rem;letter-spacing:-.01em;line-height:1.3}
+/* delikatna ramka wokół treści (jak w referencji), tylko na szerokich ekranach */
+main{max-width:var(--w);margin:0 auto;box-shadow:inset 1px 0 0 var(--line),inset -1px 0 0 var(--line)}
+
+/* ===== 3. Nagłówek ===== */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;font-size:1.15rem;letter-spacing:-.02em}
+/* Logo: SVG wbudowany w stronę (data URI), więc działa bez dodatkowych plików. Podmiana: zmień src. */
+.logo{display:block;flex:none;width:40px;height:40px}
+header nav{display:flex;align-items:center;gap:24px}
+header nav a:not(.btn){text-decoration:none;color:var(--muted);font-size:.95rem}
+header nav a:not(.btn):hover{color:var(--fg)}
+
+/* ===== 4. Przyciski ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:1px solid transparent;border-radius:var(--r);font:500 .95rem var(--font);text-decoration:none;cursor:pointer}
+.btn--primary{background:#fff;color:#0a0a0a}
+.btn--primary:hover{background:#d9d9d9}
+.btn--secondary{background:#1a1a1a;border-color:var(--line);color:#fff}
+.btn--secondary:hover{background:#262626}
+.btn--lg{width:100%;min-height:56px;font-size:1.0625rem}
+
+/* ===== 5. Hero i pole pobierania ===== */
+.hero{display:grid;gap:56px;align-items:center;padding-block:88px 96px}
+.lead{margin:24px 0 32px;max-width:34em;font-size:1.15rem;color:var(--muted)}
+.card{padding:32px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+.card h2{font-size:1.4rem}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:20px;margin:24px 0;padding:22px 0;border:solid var(--line);border-width:1px 0}
+.meta div{display:flex;flex-direction:column-reverse}  /* wartość nad etykietą (kolejność w HTML: etykieta, wartość) */
+.meta dt{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.meta dd{margin:0 0 4px;font-size:1.25rem;font-weight:500;letter-spacing:-.02em;overflow-wrap:anywhere}
+.note{margin-top:16px;font-size:.9rem;color:var(--muted)}
+.note--info{color:var(--fg)}
+@media (min-width:900px){.hero{grid-template-columns:1.1fr .9fr}}
+
+/* ===== 6. Sekcje ===== */
+section{padding:80px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{max-width:16em;margin-bottom:44px}
+.cols{display:grid;gap:32px;list-style:none;margin:0;padding:0}
+.cols>*{padding-top:20px;border-top:1px solid var(--line-2)}
+.cols p{margin-top:8px;color:var(--muted)}
+.spec{display:grid;margin:0;border-top:1px solid var(--line)}
+.spec div{display:grid;gap:4px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.spec dt{font-weight:600}
+.spec dd{margin:0;color:var(--muted)}
+@media (min-width:760px){
+  .cols--3{grid-template-columns:repeat(3,1fr)}
+  .cols--2{grid-template-columns:repeat(2,1fr);gap:40px 48px}
+  .spec div{grid-template-columns:260px 1fr}
+}
+
+/* FAQ: natywne <details>, działa bez JavaScriptu */
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:16px;min-height:44px;padding:20px 0;font-weight:600;font-size:1.1rem;list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{max-width:44em;padding-bottom:20px;color:var(--muted)}
+
+/* ===== 6b. Newsletter ===== */
+#newsletter{padding:56px 0}
+.nl{display:grid;gap:28px;align-items:center}
+.nl p{margin-top:10px;max-width:30em;color:var(--muted)}
+.goal{max-width:36em;font-size:1.25rem;color:var(--muted)}
+.nl-label{display:block;margin-bottom:8px;font-size:.9rem;font-weight:500}
+.nl-row{display:flex;gap:12px}
+.nl input[type=email]{flex:1;min-width:0;min-height:48px;padding:0 14px;background:#161616;color:var(--fg);border:1px solid var(--line-2);border-radius:var(--r);font:inherit}
+.nl input[type=email]::placeholder{color:#8a8a8a}
+.nl-row .btn{flex:none}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:.85rem;color:var(--muted)}
+.consent input{flex:none;width:18px;height:18px;margin:2px 0 0;accent-color:#fff}
+@media (min-width:900px){.nl{grid-template-columns:1fr 1fr;gap:56px}}
+@media (max-width:480px){.nl-row{flex-direction:column}}
+
+.sub{margin-top:48px;font-size:1.25rem}
+.scen{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.scen li{padding:8px 16px;border:1px solid var(--line-2);border-radius:999px;font-size:.95rem}
+
+/* ===== 7. Stopka ===== */
+footer{padding:48px 0;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
+.foot{display:grid;gap:32px}
+footer .brand{color:var(--fg);font-size:1.1rem}
+footer a:hover{color:var(--fg)}
+footer ul{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0;padding:0;list-style:none}
+.legal{grid-column:1/-1;max-width:60em;font-size:.85rem}
+.contact{margin-top:16px}
+@media (min-width:760px){.foot{grid-template-columns:1fr auto;align-items:start}}
+
+/* ===== 8. Mniejsze ekrany ===== */
+@media (max-width:1120px){main{box-shadow:none}}
+@media (max-width:720px){
+  :root{--pad:20px}
+  header nav a:not(.btn){display:none}   /* na telefonie zostaje tylko przycisk „Pobierz” */
+  .hero{padding-block:44px 56px;gap:36px}
+  .card{padding:24px}
+  .logo{width:36px;height:36px}
+  section{padding:56px 0}
+}
+/* ===== Dokumenty (polityka, regulamin, 404) ===== */
+.doc{padding-block:64px 88px;overflow-wrap:anywhere}
+.doc>*{max-width:46em}
+.doc h1{font-size:clamp(2rem,4.5vw,3rem)}
+.doc .upd{margin:12px 0 32px;color:var(--muted);font-size:.9rem}
+.doc h2{margin:40px 0 4px;font-size:1.3rem}
+.doc p,.doc li{margin-top:10px;color:var(--muted)}
+.doc ul,.doc ol{margin:0;padding-left:1.3em}
+.doc strong{color:var(--fg);font-weight:600}
+.doc a:not(.btn){color:var(--fg)}
+.doc nav{display:block}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.doc h3{margin:24px 0 4px;font-size:1.1rem}
+.doc .tbl{overflow-x:auto;margin:20px 0}
+.doc table{width:100%;border-collapse:collapse}
+.doc th,.doc td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left}
+.doc th{color:var(--fg);font-weight:600}
+.doc td{color:var(--muted)}
+.doc .crumbs{margin-bottom:24px;font-size:.9rem;color:var(--muted)}
+.doc .toc{margin:28px 0;padding:20px 24px;border:1px solid var(--line);border-radius:12px}
+.doc .toc ol{margin-top:8px}
+.doc .toc li{margin-top:6px}
+.doc .cta{margin:40px 0;padding:24px;border:1px solid var(--line-2);border-radius:16px;background:var(--panel)}
+.doc .cta h2{margin-top:0}
+.doc code{color:var(--fg)}
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="../../"><img class="logo" decoding="async" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAwIDEwMDAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iV2luZ2VkIHJhYmJpdCBsb2dvIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIxMDAwIiByeD0iMjIwIiBmaWxsPSIjZmZmZmZmIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEwNy4wNyA0Ni43MSkgc2NhbGUoMC44NDczKSI+PHBhdGggZmlsbD0iIzBkMGQwZCIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzEyLjEsOTU0LjdDMzA5LjAsOTUwLjggMzEwLjIsOTMzLjMgMzE0LjYsOTIwLjFDMzIzLjMsODk0LjIgMzg4LjYsNzg4LjMgNDIwLjcsNzQ4LjJDNDI0LjgsNzQzLjAgNDI4LjAsNzM4LjggNDI3LjgsNzM4LjZDNDI3LjcsNzM4LjUgNDI1LjAsNzM3LjYgNDIyLjAsNzM2LjZDNDA2LjgsNzMxLjcgMzk0LjgsNzE1LjkgMzg4LjMsNjkyLjVDMzg1LjksNjgzLjYgMzg1LjYsNjgwLjggMzg1LjUsNjY2LjVDMzg1LjUsNjQwLjYgMzg4LjAsNjM4LjYgNDEwLjcsNjQ2LjBDNDM1LjQsNjU0LjAgNDU4LjgsNjY1LjkgNDc4LjAsNjgwLjFMNDg2LjEsNjg2LjBMNTExLjMsNjczLjZDNjI3LjQsNjE2LjMgNzE2LjcsNTk1LjcgODA3LjQsNjA1LjRDODE0LjMsNjA2LjIgODEyLjIsNjA0LjggODAxLjAsNjAxLjFDNzY0LjYsNTg5LjAgNzI5LjgsNTg4LjAgNjY1LjAsNTk3LjFDNjIxLjQsNjAzLjIgNjE5LjUsNjAzLjQgNTkyLjUsNjAzLjRDNTcxLjYsNjAzLjUgNTY0LjcsNjAzLjEgNTU3LjMsNjAxLjdDNTI2LjksNTk1LjkgNTAzLjksNTg0LjMgNTA2LjUsNTc2LjBDNTA3LjMsNTczLjUgNTA5LjEsNTcyLjggNTM5LjUsNTYzLjVDNTg5LjYsNTQ4LjEgNjUyLjksNTI2LjUgNjU1LjYsNTIzLjhDNjU1LjgsNTIzLjUgNjQ3LjIsNTI1LjUgNjM2LjMsNTI4LjJDNjA0LjYsNTM2LjAgNTgyLjMsNTQwLjAgNTUzLjAsNTQzLjBDNDY4LjUsNTUxLjYgNDE0LjUsNTM3LjUgMzc1LjMsNDk2LjdDMzY1LjAsNDg1LjkgMzU5LjcsNDc4LjIgMzYwLjIsNDc0LjRDMzYwLjcsNDY5LjcgMzYzLjYsNDY5LjAgMzc5LjAsNDcwLjJDNDA5LjQsNDcyLjQgNDY0LjEsNDcwLjEgNTAyLjYsNDY1LjBDNTM0LjMsNDYwLjggNTM0LjYsNDYwLjUgNTA5LjAsNDU5LjhDNDQ0LjksNDU3LjkgMzk4LjksNDQ3LjMgMzYwLjMsNDI1LjRDMzE0LjgsMzk5LjcgMjgxLjQsMzUzLjggMjcwLjEsMzAxLjZDMjY3LjYsMjkwLjEgMjY3LjUsMjg3LjIgMjY5LjYsMjg0LjJDMjcyLjEsMjgwLjUgMjc1LjQsMjgxLjYgMjkyLjgsMjkxLjZDMzQxLjUsMzE5LjYgMzgzLjMsMzM1LjkgNDM5LjUsMzQ4LjlDNDU3LjIsMzUzLjEgNDYwLjIsMzUzLjMgNDUyLjksMzUwLjFDNDI0LjEsMzM3LjYgMzkyLjUsMzE5LjIgMzczLjUsMzAzLjlDMzI5LjYsMjY4LjYgMzAyLjQsMjE2LjUgMjk1LjUsMTU0LjZDMjkyLjcsMTI5LjcgMjkzLjcsMTE3LjQgMjk4LjUsMTE1LjJDMzAzLjEsMTEzLjEgMzA0LjAsMTEzLjggMzMyLjYsMTM4LjVDNDEzLjEsMjA4LjQgNDYyLjksMjM3LjUgNjI5LjUsMzEyLjVDNzEwLjMsMzQ4LjkgNzM5LjMsMzY1LjkgNzY1LjAsMzkxLjlDNzgyLjUsNDA5LjUgNzg4LjEsNDE3LjkgODEzLjksNDY0LjRDODQxLjcsNTE0LjYgODc1LjIsNTQ5LjMgOTEwLjUsNTY0LjRDOTI1LjMsNTcwLjggOTI0LjcsNTcwLjkgOTMxLjMsNTU5LjRDOTQyLjksNTM4LjkgOTU4LjcsNTIwLjYgOTcyLjksNTExLjJDOTc2LjQsNTA4LjkgOTc5LjEsNTA3LjAgOTc4LjksNTA2LjlDOTc4LjcsNTA2LjkgOTc2LjksNTA2LjYgOTc1LjAsNTA2LjNDOTA5LjQsNDk3LjYgODU1LjYsNDUyLjYgODQzLjAsMzk1LjdDODQxLjQsMzg4LjUgODQxLjUsMzg4LjYgODE5LjAsMzc4LjZDNzQxLjcsMzQzLjkgNzA3LjQsMzE3LjkgNjg1LjIsMjc3LjBDNjczLjAsMjU0LjQgNjY2LjAsMjIyLjEgNjY3LjUsMTk1LjhDNjY4LjMsMTgzLjEgNjY5LjgsMTc4LjQgNjczLjksMTc2LjNDNjc3LjksMTc0LjQgNjgwLjUsMTc2LjIgNjk3LjksMTk0LjJDNzQzLjUsMjQxLjIgNzgwLjYsMjY3LjAgODU0LjgsMzAzLjVDODk5LjksMzI1LjcgOTE0LjIsMzM0LjUgOTM1LjEsMzUyLjdDOTYwLjYsMzc0LjcgOTc1LjksMzkzLjkgOTk4LjcsNDMyLjFDMTAxOC42LDQ2NS41IDEwMjAuNCw0NjcuMiAxMDQ0LjIsNDczLjRDMTA5Ni41LDQ4Ny4xIDExMjMuNyw1MTAuMSAxMTU3LjIsNTY4LjhDMTE2Ny40LDU4Ni42IDExNjcuMiw1OTEuNCAxMTU1LjcsNjAzLjdDMTEzNC42LDYyNi4yIDEwOTYuOCw2MzguOSAxMDUwLjcsNjM5LjBDMTAzOS4wLDYzOS4wIDEwMzYuOSw2NDAuMSAxMDI2LjksNjUxLjFDMTAwMy45LDY3Ni43IDk5My4yLDY4Ni4xIDk3OS4xLDY5My40TDk3MC43LDY5Ny43TDk4OS42LDcwNC4wQzEwNDYuMyw3MjIuOCAxMTQxLjgsNzYyLjIgMTE0NC43LDc2OC4wQzExNDcuMSw3NzIuNyAxMTQyLjQsNzc3LjMgMTEyNy40LDc4NC44QzExMDUuMiw3OTUuOSAxMDc2LjcsODA0LjEgMTA0Mi4wLDgwOS4yQzEwMjEuMyw4MTIuMiA5NzQuNSw4MTIuNSA5NTUuNSw4MDkuN0M5MTcuOCw4MDQuMCA4OTAuNiw3OTUuOSA4NDMuNSw3NzYuMEM3ODUuMiw3NTEuNCA3NDIuOCw3NDMuOSA3MDQuNSw3NTEuNUM2ODYuNSw3NTUuMSA2NzYuNCw3NjAuNyA2NDcuOSw3ODIuNkM2MDUuMCw4MTUuNiA1NzkuMiw4MjkuNSA1NDEuNCw4NDAuNEM1MzAuNSw4NDMuNSA1MjAuMyw4NDUuNSA0ODguMCw4NTAuNUM0NjMuNCw4NTQuNCA0NDcuMyw4NjIuNCA0MjEuMCw4ODMuOUMzNzguMCw5MTkuMCAzNjcuMyw5MjcuMyAzNDkuMCw5MzkuM0MzMjcuMiw5NTMuNiAzMTUuNCw5NTguNSAzMTIuMSw5NTQuN3pNMTA2OS4zLDU1OC42QzEwNzYuNiw1NTUuNiAxMDgxLjksNTQ1LjggMTA4MC42LDUzNy41QzEwNzcuMiw1MTYuNCAxMDQ2LjcsNTE1LjcgMTA0MS45LDUzNi42QzEwMzkuOSw1NDUuMyAxMDQ0LjcsNTU1LjIgMTA1Mi41LDU1OC42QzEwNTYuNCw1NjAuMyAxMDY1LjIsNTYwLjQgMTA2OS4zLDU1OC42eiIvPjwvZz48cmVjdCB4PSIxNS4wIiB5PSIxNS4wIiB3aWR0aD0iOTcwIiBoZWlnaHQ9Ijk3MCIgcng9IjIwNS4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZDBkMGQiIHN0cm9rZS13aWR0aD0iMzAiLz48L3N2Zz4=" alt="Logo FlyBit: królik ze skrzydłami" width="40" height="40">FlyBit</a>
+    <nav aria-label="Główna nawigacja"><a href="../../blog/">Blog</a><a class="btn btn--secondary" href="../../">Strona główna</a></nav>
+  </div>
+</header>
+<main id="tresc">
+  <article class="wrap doc">
+    <nav class="crumbs" aria-label="Okruszki"><a href="../../">Strona główna</a> / <a href="../">Blog</a> / Ile znaków ma SMS?</nav>
+    <h1>Ile znaków ma SMS? Limity, polskie litery i koszt segmentów</h1>
+    <p class="upd"><time datetime="2026-10-16">16 października 2026</time> · około 6 minut czytania</p>
+    <p><strong>Krótko:</strong> pojedynczy SMS ma 160 znaków, jeśli mieści się w podstawowym alfabecie GSM-7. Wystarczy jedna polska litera, emoji albo „ozdobny” cudzysłów z edytora tekstu, a cała wiadomość przechodzi na kodowanie Unicode, w którym limit spada do 70 znaków. Dłuższe wiadomości są dzielone na segmenty po 153 (GSM-7) lub 67 (Unicode) znaków, a większość bramek SMS rozlicza każdy segment osobno.</p>
+    <nav class="toc" aria-label="Spis treści"><strong>Spis treści</strong><ol><li><a href="#limity">Limity znaków SMS</a></li><li><a href="#polskie-litery">Dlaczego polskie litery skracają SMS do 70 znaków?</a></li><li><a href="#unicode">Jakie znaki przełączają SMS na Unicode?</a></li><li><a href="#podwojne">Znaki, które liczą się podwójnie</a></li><li><a href="#koszt">Ile kosztuje SMS z polskimi literami?</a></li><li><a href="#jak-zmiescic">Jak zmieścić wiadomość w jednym SMS-ie?</a></li><li><a href="#jak-liczyc">Jak policzyć segmenty krok po kroku?</a></li><li><a href="#flybit">Jak sprawdzić SMS w FlyBit?</a></li><li><a href="#faq">Najczęstsze pytania</a></li></ol></nav>
+    <h2 id="limity">Limity znaków SMS</h2>
+    <p>Limit zależy od kodowania, w jakim wysyłana jest wiadomość. Kodowanie wybiera nadawca (bramka SMS) na podstawie treści.</p>
+    <div class="tbl" tabindex="0" role="region" aria-label="Tabela: limity znaków SMS w zależności od kodowania"><table><caption class="sr-only">Limity znaków SMS w zależności od kodowania</caption><thead><tr><th scope="col">Kodowanie</th><th scope="col">Pojedynczy SMS</th><th scope="col">Segment długiej wiadomości</th></tr></thead><tbody><tr><td>GSM-7</td><td>160 znaków</td><td>153 znaki</td></tr><tr><td>Unicode (UCS-2)</td><td>70 znaków</td><td>67 znaków</td></tr></tbody></table></div>
+    <p>Dlaczego segmenty są krótsze niż pojedynczy SMS? Każda część długiej wiadomości zawiera krótki nagłówek techniczny, dzięki któremu telefon skleja segmenty w całość. Nagłówek zajmuje miejsce, więc na treść zostaje 153 zamiast 160 znaków (GSM-7) lub 67 zamiast 70 (Unicode).</p>
+    <h2 id="polskie-litery">Dlaczego polskie litery skracają SMS do 70 znaków?</h2>
+    <p>Alfabet GSM-7 powstał z myślą o językach zachodnioeuropejskich i nie zawiera polskich liter: ą, ć, ę, ł, ń, ó, ś, ź, ż ani ich wielkich odpowiedników. Gdy wiadomość zawiera choć jedną z nich, nie da się jej zapisać w GSM-7. <strong>Cała wiadomość</strong>, a nie tylko ta jedna litera, jest wtedy wysyłana w Unicode (UCS-2), w którym każdy znak zajmuje dwa bajty. Stąd limit 70 znaków.</p>
+    <p>Przykład: wiadomość o długości 115 znaków bez polskich liter to jeden segment. Zamień w niej jedno „e” na „ę”, a ta sama wiadomość to już dwa segmenty, czyli dwukrotnie wyższy koszt.</p>
+    <h2 id="unicode">Jakie znaki przełączają SMS na Unicode?</h2>
+    <ul>
+      <li><strong>Polskie litery:</strong> ą ć ę ł ń ó ś ź ż i ich wielkie odpowiedniki.</li>
+      <li><strong>Inne alfabety:</strong> cyrylica i pozostałe znaki spoza GSM-7.</li>
+      <li><strong>Emoji.</strong></li>
+      <li><strong>Znaki typograficzne:</strong> cudzysłowy „ ” “ ” ‘ ’ oraz pauzy – — wstawiane automatycznie przez edytory tekstu, takie jak Word czy Dokumenty Google.</li>
+      <li><strong>„Niewidoczne” znaki</strong> wklejone z edytora, na przykład twarda spacja.</li>
+    </ul>
+    <p>Wskazówka: wklej treść do prostego edytora tekstu, aby pozbyć się znaków typograficznych, zanim policzysz długość.</p>
+    <h2 id="podwojne">Znaki, które liczą się podwójnie</h2>
+    <p>Nawet w GSM-7 nie każdy znak zajmuje jedno miejsce. Znaki z tzw. tablicy rozszerzeń, takie jak ^ { } \ [ ] ~ | oraz €, liczą się jako dwa znaki. Emoji w Unicode zwykle również zajmują dwie jednostki. Przy treści tuż pod limitem takie drobiazgi decydują, czy zmieścisz się w jednym segmencie.</p>
+    <h2 id="koszt">Ile kosztuje SMS z polskimi literami? Przykłady</h2>
+    <p>Liczba segmentów dla wiadomości o danej długości, w zależności od kodowania:</p>
+    <div class="tbl" tabindex="0" role="region" aria-label="Tabela: liczba segmentów SMS w zależności od długości wiadomości i kodowania"><table><caption class="sr-only">Liczba segmentów SMS w zależności od długości wiadomości i kodowania</caption><thead><tr><th scope="col">Liczba znaków</th><th scope="col">Segmenty w GSM-7</th><th scope="col">Segmenty w Unicode</th></tr></thead><tbody><tr><td>70</td><td>1</td><td>1</td></tr><tr><td>100</td><td>1</td><td>2</td></tr><tr><td>160</td><td>1</td><td>3</td></tr><tr><td>200</td><td>2</td><td>3</td></tr><tr><td>306</td><td>2</td><td>5</td></tr><tr><td>320</td><td>3</td><td>5</td></tr></tbody></table></div>
+    <p>Przykładowo, przy założeniu ceny 0,10 zł za segment, kampania do 10 000 odbiorców z wiadomością o długości 160 znaków kosztuje 1000 zł w GSM-7 (1 segment), ale 3000 zł w Unicode (3 segmenty). To wyłącznie ilustracja, bo ceny zależą od dostawcy i wolumenu.</p>
+    <h2 id="jak-zmiescic">Jak zmieścić wiadomość w jednym SMS-ie?</h2>
+    <ol>
+      <li><strong>Skróć treść</strong> i zacznij od najważniejszej informacji.</li>
+      <li><strong>Zamień znaki typograficzne</strong> na zwykłe: cudzysłów prosty, zwykły myślnik.</li>
+      <li><strong>Zrezygnuj z emoji</strong> w wiadomościach, które mają być tanie.</li>
+      <li><strong>Rozważ wariant bez polskich liter.</strong> Obniża koszt, ale może pogorszyć czytelność i wrażenie profesjonalizmu, więc warto sprawdzić w teście A/B, który wariant działa lepiej na Twoich odbiorcach.</li>
+      <li><strong>Zostaw miejsce na link i informację o wypisaniu się.</strong> W kampaniach marketingowych zajmują one sporą część limitu.</li>
+      <li><strong>Licz personalizację na najdłuższych wartościach</strong>, na przykład na najdłuższym imieniu w bazie.</li>
+      <li><strong>Sprawdź, jak segmenty liczy Twoja bramka SMS.</strong> Zasady mogą się nieznacznie różnić.</li>
+    </ol>
+    <h2 id="jak-liczyc">Jak policzyć segmenty krok po kroku?</h2>
+    <ol>
+      <li>Sprawdź, czy wszystkie znaki mieszczą się w GSM-7. Jeśli choć jeden nie, wiadomość jest w Unicode.</li>
+      <li>Policz znaki, przy czym znaki rozszerzone i emoji liczą się po dwa.</li>
+      <li>GSM-7: do 160 znaków to jeden segment, powyżej dziel liczbę znaków przez 153 i zaokrąglij w górę. Unicode: do 70 znaków to jeden segment, powyżej dziel przez 67 i zaokrąglij w górę.</li>
+    </ol>
+    <p>Dostawcy mogą liczyć nieco inaczej, więc traktuj wynik jako szacunek i porównaj go z raportem swojej bramki.</p>
+    <section class="cta" aria-labelledby="flybit">
+      <h2 id="flybit">Jak sprawdzić SMS w FlyBit?</h2>
+      <p><a href="../../">FlyBit</a> to plugin open source do Claude, który przygotowuje szkice automatyzacji e-mail i SMS. Jego skill <code>sms-check</code> wykrywa kodowanie (GSM-7 albo Unicode), liczy segmenty (limity 160/153 i 70/67), wskazuje znaki podnoszące koszt, takie jak polskie litery, ozdobne cudzysłowy czy emoji, podaje wariant bez polskich znaków i szacuje koszt, gdy podasz cenę segmentu i liczbę odbiorców. Zastępuje <code>[LINK]</code>, <code>[OPT-OUT]</code> i <code>{token}</code> typową długością, więc liczysz realistyczną wiadomość.</p>
+      <p>FlyBit niczego nie wysyła, a wynik to szacunek. <a href="../../#funkcje">Zobacz funkcje</a> albo <a href="https://github.com/DamianHoffman/FlyBit">kod źródłowy na GitHubie</a>.</p>
+    </section>
+    <h2 id="faq">Najczęstsze pytania</h2>
+    <h3>Ile znaków ma SMS z polskimi literami?</h3>
+    <p>70 znaków w pojedynczej wiadomości. Jeśli treść jest dłuższa, jest dzielona na segmenty po 67 znaków.</p>
+    <h3>Czy jedna polska litera zmienia całą wiadomość?</h3>
+    <p>Tak. Kodowanie dotyczy całej wiadomości, więc jedno „ę” przełącza na Unicode wszystkie znaki, a limit spada ze 160 do 70 znaków.</p>
+    <h3>Czy emoji skracają SMS?</h3>
+    <p>Tak. Emoji wymusza Unicode i zwykle zajmuje dwie jednostki, a złożone emoji nawet więcej.</p>
+    <h3>Czy można wysłać SMS z polskimi literami bez dopłaty?</h3>
+    <p>To zależy od dostawcy i operatora. Standardowo polskie litery oznaczają Unicode i więcej segmentów, więc sprawdź cennik i sposób liczenia w swojej bramce SMS.</p>
+    <h3>Dlaczego długie SMS-y mają krótsze segmenty?</h3>
+    <p>Każdy segment długiej wiadomości zawiera krótki nagłówek techniczny, dzięki któremu telefon skleja części w całość. Zajmuje on miejsce, więc na treść zostaje 153 (GSM-7) lub 67 (Unicode) znaków.</p>
+    <h2>Źródła i uwagi</h2>
+    <p>Limity opisują standardy 3GPP: TS 23.038 (zestawy znaków) i TS 23.040 (technologia SMS). Dostawcy i operatorzy mogą stosować własne zasady rozliczania. Artykuł nie jest poradą prawną; o wymogach dotyczących zgód na wiadomości marketingowe zadecyduj z prawnikiem.</p>
+  </article>
+</main>
+<footer>
+  <div class="wrap foot">
+    <ul aria-label="Nawigacja i informacje prawne">
+      <li><a href="../../">Strona główna</a></li>
+      <li><a href="../../blog/">Blog</a></li>
+      <li><a href="../../polityka-prywatnosci.html">Polityka prywatności</a></li>
+      <li><a href="../../regulamin.html">Regulamin</a></li>
+    </ul>
+    <p class="legal">© <span id="rok">2026</span> FlyBit. Wszelkie prawa zastrzeżone. FlyBit jest niezależnym projektem i nie jest oficjalnie powiązany z firmami Anthropic i GitHub.</p>
+  </div>
+</footer>
+<script>document.getElementById('rok').textContent = new Date().getFullYear();</script>
+</body>
+</html>

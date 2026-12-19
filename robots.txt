@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://damianhoffman.github.io/flybit-site/sitemap.xml

@@ -1,67 +1,38 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img src="assets/logo.png" alt="FlyBit logo" width="160">
-  </picture>
-</p>
+# FlyBit website
 
-<h1 align="center">FlyBit</h1>
+Source of the FlyBit landing page and blog: https://damianhoffman.github.io/flybit-site/
 
-<p align="center">
-  Plan, write and check your email and SMS marketing automations.<br>
-  Free and open source. Works inside Claude.
-</p>
+FlyBit is an open-source plugin for Claude that helps small businesses and startups plan, write, check and measure email and SMS automations. The plugin lives in its own repository: https://github.com/DamianHoffman/FlyBit
 
-## What is FlyBit?
+*Po polsku:* to repozytorium zawiera stronę projektu FlyBit (strona główna, blog, polityka prywatności, regulamin). Wtyczka jest w osobnym repozytorium (link wyżej).
 
-FlyBit helps small businesses and startups set up marketing automations. These are the emails and text messages (SMS) that go out on their own, such as a welcome message to a new subscriber.
+## Structure
 
-You tell Claude about your business. FlyBit gives you a ready plan, the message texts and a checklist. Then you copy them into the email or SMS tool you already use.
+```
+index.html                         landing page
+blog/                              blog index and articles
+polityka-prywatnosci.html          privacy policy (draft, review before use)
+regulamin.html                     terms (draft, review before use)
+404.html                           not-found page
+sitemap.xml, robots.txt            SEO files
+og-image.png, favicon.ico, ...     sharing image and icons
+```
 
-**FlyBit does not send anything.** It prepares and checks your messages. You stay in control.
+Plain HTML and CSS. There is no build step, no cookies, no analytics and no external requests.
 
-## What you can do with it
+## Run locally
 
-- **Build an automation:** welcome emails, a reminder for forgotten shopping carts, a thank-you and review request, a message to win back old customers, or a follow-up for new leads.
-- **Check your text messages:** see if an SMS is too long, what it will cost and how to make it shorter.
-- **Check your messages against a rules checklist:** consent, unsubscribe and honest wording. It covers the EU, Poland and the United States, plus health messages in Poland.
-- **Test two versions of a message:** plan the test, then read the results in plain words.
+```
+python3 -m http.server 8000
+```
 
-## Get started
+Open http://localhost:8000/
 
-You need a paid Claude plan (Pro, Max, Team or Enterprise).
+## Deploy
 
-1. Download `flybit-plugin.zip` from the [latest release](../../releases/latest).
-2. In Claude, open **Settings > Capabilities** and turn on "Code execution and file creation". Then go to **Customize > Plugins > Add > Upload plugin** and choose the file you downloaded.
-3. Start a chat and ask for what you need.
+GitHub Pages: *Settings > Pages > Build and deployment > Deploy from a branch > `main` / `(root)`*.
+If you rename the repository or add a custom domain, replace `https://damianhoffman.github.io/flybit-site/` in all files (canonical, Open Graph, structured data, sitemap).
 
-## Things to try
+## Content
 
-- "Help me set up a welcome email series for my online shop."
-- "Check this SMS and tell me if it is too long: *paste your text here*"
-- "I want to win back customers who have not bought for 6 months. Email and SMS."
-
-## Good to know
-
-- FlyBit gives you drafts and checklists. It is **not legal advice**. Before you send marketing messages, check the rules in your country or ask a professional.
-- Do not paste customers' personal data into the chat.
-- FlyBit is a new project (version 0.2.0) and has been tried in Claude chat. If something does not work, please [tell us](../../issues).
-
-<details>
-<summary>Using Claude Code?</summary>
-
-Download the same file and run `claude --plugin-dir ./flybit-plugin.zip`. You need Claude Code 2.1.128 or later and Python 3. The commands are `/flybit:new-automation`, `/flybit:sms-check`, `/flybit:compliance-review` and `/flybit:ab-test`.
-
-</details>
-
-## Help make it better
-
-You can add a new automation, the rules for another country, or a fix. See [CONTRIBUTING.md](CONTRIBUTING.md). To report a security problem, see [SECURITY.md](SECURITY.md).
-
-## License
-
-MIT, see [LICENSE](LICENSE). FlyBit is an independent open-source project. It is not affiliated with or endorsed by Anthropic.
-
-## Po polsku
-
-FlyBit to darmowa wtyczka do Claude, która pomaga małym firmom i startupom zaplanować, napisać i sprawdzić automatyczne e-maile i SMS-y. Niczego nie wysyła: dostajesz gotowy plan, który wklejasz do swojego narzędzia. Instalacja: pobierz plik z zakładki Releases, w Claude włącz „Code execution and file creation" w Settings > Capabilities, a potem Customize > Plugins > Add > Upload plugin. To nie jest porada prawna.
+Texts, graphics and the logo: all rights reserved. The plugin code is MIT-licensed in the plugin repository.
